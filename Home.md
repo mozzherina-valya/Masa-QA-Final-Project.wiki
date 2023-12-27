@@ -29,7 +29,7 @@ Main functionalities:
 
  **2. Decomposition**
 
-The full decomposition of the [store](https://atid.store/) is attached [here](https://github.com/mozzherina-valya/Masa-QA-Final-Project.wiki.git) as a mind map***
+The full decomposition of the [store](https://atid.store/) is attached [here](https://github.com/mozzherina-valya/Masa-QA-Final-Project/wiki/Decomposition#the-full-decomposition-of-the-stores-functional-elements) as a mind map***
 
 ***In the mind map I tried to illustrate mostly the functional elements that can be interacted by user
 
