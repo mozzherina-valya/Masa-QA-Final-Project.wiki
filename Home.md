@@ -27,13 +27,7 @@ Main functionalities:
 **The opportunity to contact with the seller is also a must, especially nowadays due to possible logistical problems during the wartime
 
 
-### 2. Decomposition
-
-The full decomposition of the [store](https://atid.store/) is attached [here](https://github.com/mozzherina-valya/Masa-QA-Final-Project/wiki/Decomposition#the-full-decomposition-of-the-stores-functional-elements) as a mind map***
-
-***In the mind map I tried to illustrate mostly the functional elements that can be interacted by user
-
-### 3. Testing Types (top-three of most crucial)
+### 2. Testing Types (top-three of most crucial)
 
 * Functional testing (+ integration)
 
@@ -41,6 +35,16 @@ The full decomposition of the [store](https://atid.store/) is attached [here](ht
 
 * GUI testing
 
-### 4. Checklist
+### 3. Tests for automation
 
-The full checklist is located [here](https://github.com/mozzherina-valya/Masa-QA-Final-Project/wiki/Checklist#checklist-for-test-planning)
+The list below contains tests that can be possibly be atomated:
+
+* interational testing (APIs, databases, payments, feedback etc.)
+
+* functional testing (navigations, calculations, searching etc.)
+
+* stress testing
+
+* security testing
+
+* compatibility testing
