@@ -1,4 +1,4 @@
-# Check-list for Test Planning
+# Checklist for Test Planning
 ### Functional testing
 
 1) **Website navigation**:
