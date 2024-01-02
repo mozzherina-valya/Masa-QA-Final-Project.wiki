@@ -1,4 +1,7 @@
-Here are some Test Cases Examples:
+Here are some Test Cases Examples
+
+***
+
 
 ### 1. E2E Testing 
 
